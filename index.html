@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-3FCX0LPESY"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-3FCX0LPESY");
+    </script>
+
+    <meta charset="utf-8" />
+    <title>MC 26.27 Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MC APPLICATION" />
+    <link rel="icon" href="img/logo awan.png" />
+    <!-- Preload critical images for faster LCP -->
+    <link rel="preload" as="image" href="img/Direction sharaf 26.27.png" />
+    <link rel="preload" as="image" href="img/logo awan.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="css mcp/bootstrap.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link
+      href="css mcp/stack-interface.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link href="css mcp/socicon.css" rel="stylesheet" type="text/css" media="all" />
+    <link
+      href="css mcp/lightbox.min.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link
+      href="css mcp/flickity.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link
+      href="css mcp/iconsmind.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link
+      href="css mcp/jquery.steps.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link href="css mcp/theme.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="css mcp/theme-red.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="css mcp/custom.css" rel="stylesheet" type="text/css" media="all" />
+    <link
+      href="css mcp/font-roboto.css"
+      rel="stylesheet"
+      type="text/css"
+      media="all"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:200,300,400,400i,500,600,700%7CMerriweather:300,300i"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,500,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Inter&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Unified font across the site */
+      html, body, .nav-container, .side-menu, .menu-vertical, .bar, h1, h2, h3, h4, h5, h6, p, a, span { font-family: "Inter", sans-serif !important; }
+      @media (max-width: 992px){
+        .background-image-holder{
+          position: unset;
+          min-height: 26vh !important;
+
+        }
+      }
+      /* Nav bar: same dark gradient burgundy as website (all screen sizes) */
+      .nav-container, .nav-container .bar { background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #7D221F 100%) !important; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+      .nav-container .bar--transparent { background: transparent !important; }
+      .nav-container .nav-logo { filter: brightness(0) invert(1); }
+      .nav-container .menu-toggle, .nav-container .menu-toggle i { color: #ffffff !important; }
+      /* Burger button: ensure icon is visible (CSS fallback if icon font fails) */
+      .nav-container .menu-toggle { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; text-decoration: none !important; position: relative; }
+      .nav-container .menu-toggle i { font-size: 1.5rem; line-height: 1; display: flex !important; align-items: center; justify-content: center; background: transparent !important; }
+      /* Hamburger icon: CSS-drawn three lines so it always shows (avoids icon font loading issues) */
+      .nav-container .menu-toggle .stack-interface.stack-menu { font-family: inherit !important; position: relative; width: 24px; height: 18px; display: block !important; }
+      .nav-container .menu-toggle .stack-interface.stack-menu:before { content: '' !important; position: absolute; left: 0; top: 0; width: 24px; height: 2px; background: #ffffff; border-radius: 1px; box-shadow: 0 8px 0 #ffffff, 0 16px 0 #ffffff; margin: 0 !important; font-family: inherit !important; }
+      /* Remove white circle behind burger */
+      .nav-container .menu-toggle { background: transparent !important; border-radius: 0 !important; box-shadow: none !important; }
+      .nav-container .menu-toggle:before,
+      .nav-container .menu-toggle:after { display: none !important; content: none !important; }
+      .nav-container img.nav-logo { height: 72px !important; max-height: 72px !important; width: auto !important; }
+      /* Side menu when opened: burgundy to match nav, same font */
+      .notification.side-menu.bg--white { background: linear-gradient(180deg, #7D221F 0%, #5a1916 100%) !important; }
+      .side-menu .side-menu__module { padding: 2.5rem 1.5rem 2rem 2rem; }
+      .side-menu .menu-vertical { list-style: none; padding: 0; margin: 0; }
+      .side-menu .menu-vertical li { margin: 0; }
+      .side-menu .menu-vertical a { color: #ffffff !important; font-family: "Inter", sans-serif !important; font-size: 1.05rem; padding: 0.75em 1em; display: block; border-bottom: 1px solid rgba(255,255,255,0.12); text-decoration: none !important; transition: color 0.2s, background 0.2s; }
+      .side-menu .menu-vertical a:hover { color: #ff8a8a !important; background: rgba(255,255,255,0.08); }
+      .side-menu .menu-vertical .color--success { color: #ff8a8a !important; }
+      /* Red/burgundy section ? high-contrast light text on dark bg */
+      section.bg-burgundy h1, section.bg-burgundy h2, section.bg-burgundy h3,
+      section.bg-burgundy h4, section.bg-burgundy h5, section.bg-burgundy p,
+      section.bg-burgundy .process__item h4, section.bg-burgundy .process__item p,
+      section.bg-burgundy .process__item a,
+      section.bg-burgundy .feature h4, section.bg-burgundy .feature h5, section.bg-burgundy .feature p,
+      section.bg-burgundy .boxed h5, section.bg-burgundy .boxed p,
+      section.bg-burgundy .accordion__title .h5, section.bg-burgundy .accordion__content p,
+      section.bg-burgundy .accordion__content a,
+      section.bg-burgundy .color--primary-1, section.bg-burgundy .color--error,
+      section.bg-burgundy .color--success, section.bg-burgundy .color--primary-10 { color: #ffffff !important; }
+      section.bg-burgundy .accordion__title { color: #ff6b6b !important; border-color: rgba(255,107,107,0.3); }
+      section.bg-burgundy .boxed.boxed--border { border-color: rgba(255,255,255,0.2); }
+      /* Vertical tabs in burgundy: all tab titles bright; active tab accent */
+      section.bg-burgundy .tabs-container.tabs--vertical .tabs .tab__title,
+      section.bg-burgundy .tabs-container.tabs--vertical .tabs .tab__title .h5,
+      section.bg-burgundy .tabs-container.tabs--vertical .tabs li .tab__title span { color: #ffffff !important; }
+      section.bg-burgundy .tabs-container.tabs--vertical .tabs li.active .tab__title,
+      section.bg-burgundy .tabs-container.tabs--vertical .tabs li.active .tab__title span { color: #ff8a8a !important; border-left-color: #ff8a8a !important; }
+      section.bg-burgundy .tabs-container .tab__content { color: #ffffff !important; }
+      footer[style*="linear-gradient(135deg, #1a0000"] .type--fine-print,
+      footer[style*="linear-gradient(135deg, #1a0000"] a { color: #ffffff !important; }
+      /* White footer ? high contrast */
+      .footer-white {
+        background: #ffffff !important;
+        padding: 50px 0 30px;
+        border-top: 3px solid #7D221F;
+      }
+      .footer-white .footer-divider {
+        border-top: 1px solid rgba(125, 34, 31, 0.2);
+        padding-top: 20px;
+        margin-top: 20px;
+      }
+      .footer-white .footer-credit-link {
+        color: #7D221F !important;
+        text-decoration: none !important;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+      .footer-white .footer-credit-link:hover { color: #5a1916 !important; }
+      .footer-white .footer-logo-wrap {
+        display: inline-block;
+        background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #7D221F 100%);
+        padding: 20px 24px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 16px rgba(125, 34, 31, 0.25);
+      }
+      /* White section ? stronger dark text for Process and Timeline */
+      section:not(.bg-burgundy) .process__item h4,
+      section:not(.bg-burgundy) .process__item a { color: #1a1a1a !important; }
+      /* Timeline line and dots ? burgundy */
+      .process-1:before { background: #7D221F !important; }
+      .process__item:after { background: #7D221F !important; border-color: #7D221F !important; }
+      /* Application Package ? white cards with dark text on burgundy section */
+      #pack .feature-3.boxed {
+        background: #ffffff !important;
+        border: 1px solid rgba(125, 34, 31, 0.2) !important;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        color: #252525 !important;
+      }
+      #pack .feature-3.boxed .h1--large { color: #7D221F !important; font-weight: 700; }
+      #pack .feature-3.boxed h4 { color: #1a1a1a !important; font-weight: 600; }
+      #pack .feature-3.boxed p,
+      #pack .feature-3.boxed a { color: #333333 !important; }
+      #pack .feature-3.boxed .color--error { color: #7D221F !important; font-weight: 500; }
+      /* Submit button ? high contrast in burgundy section */
+      #submit .submit-btn-link {
+        display: inline-block; padding: 16px 40px; margin: 20px 0;
+        background: #ffffff; color: #7D221F !important;
+        font-weight: 700; font-size: 1.1em; text-decoration: none !important;
+        border-radius: 8px; border: 2px solid #ffffff;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        transition: background 0.3s, color 0.3s, transform 0.2s;
+      }
+      #submit .submit-btn-link:hover { background: #ff8a8a; color: #1a0000 !important; border-color: #ff8a8a; transform: translateY(-2px); }
+      #submit .masonry__item h4, #submit .masonry__item span { color: #ffffff !important; }
+      /* Questionnaire ? cleaner layout and readability */
+      #ques { max-width: 900px; margin: 0 auto; }
+      #ques h1 { color: #252525; margin-bottom: 0.5em; }
+      #ques h1::after {
+        content: ""; display: block; width: 64px; height: 4px;
+        background: #7D221F; margin: 0.4em auto 0; border-radius: 2px;
+      }
+      #ques .accordion { border: none; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+      #ques .accordion li { border: none; }
+      #ques .accordion li .accordion__title {
+        padding: 1em 1.25em; border: none; border-bottom: 1px solid #eee;
+        background: #fafafa; color: #252525; font-weight: 600;
+        border-left: 4px solid #7D221F; transition: background 0.2s, color 0.2s;
+      }
+      #ques .accordion li .accordion__title:hover { background: #f5f5f5; color: #7D221F; }
+      #ques .accordion li .accordion__title .h5 { font-size: 0.95em; letter-spacing: 0.02em; }
+      #ques .accordion li.active .accordion__title {
+        background: #7D221F; color: #fff !important; border-left-color: #5a1916;
+      }
+      #ques .accordion li.active .accordion__title .h5 { color: #fff !important; }
+      #ques .accordion li .accordion__content {
+        max-height: none; padding: 0; border-bottom: 1px solid #eee;
+      }
+      #ques .accordion li.active .accordion__content { max-height: none; }
+      #ques .accordion li.active .accordion__content > * { display: block !important; padding: 1.25em 1.25em 1.25em 1.5em; }
+      #ques .accordion__content p { margin: 0; line-height: 1.75; color: #333 !important; }
+      #ques .accordion__content a {
+        display: block; color: #333 !important; text-decoration: none !important;
+        padding: 0.5em 0; border-bottom: 1px solid #f0f0f0; font-size: 0.95em;
+      }
+      #ques .accordion__content a:last-of-type { border-bottom: none; }
+      #ques .accordion__content a:hover { color: #7D221F !important; }
+      /* Preloader */
+      #page-preloader {
+        position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+        background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #7D221F 100%);
+        z-index: 99999; display: flex; align-items: center; justify-content: center;
+        transition: opacity 0.5s ease, visibility 0.5s ease;
+      }
+      #page-preloader.preloader-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      #page-preloader .preloader-inner {
+        text-align: center;
+      }
+      #page-preloader .preloader-logo {
+        max-width: 140px; height: auto; margin-bottom: 24px; opacity: 0.95;
+      }
+      #page-preloader .preloader-spinner {
+        width: 40px; height: 40px; margin: 0 auto;
+        border: 3px solid rgba(255,255,255,0.2);
+        border-top-color: #ff8a8a;
+        border-radius: 50%;
+        animation: preloader-spin 0.8s linear infinite;
+      }
+      @keyframes preloader-spin { to { transform: rotate(360deg); } }
+
+      /* Submit section: always show masonry items (theme hides them until Isotope adds masonry--active; we skip Isotope here) */
+      #submit .masonry__container .masonry__item { opacity: 1 !important; pointer-events: auto !important; }
+      /* ========== DESKTOP: Submit section – three contacts in one row, top-aligned ========== */
+      @media (min-width: 768px) {
+        #submit .masonry__container.row { display: flex !important; flex-wrap: nowrap !important; align-items: flex-start !important; justify-content: center !important; height: auto !important; }
+        /* Override Isotope absolute positioning so all three items sit in one row at the same top */
+        #submit .masonry__item { position: relative !important; left: auto !important; top: auto !important; right: auto !important; bottom: auto !important; flex: 0 0 33.333% !important; max-width: 33.333% !important; z-index: 2 !important; align-self: flex-start !important; vertical-align: top !important; }
+        #submit .masonry__item .project-thumb { position: relative; z-index: 1; }
+        #submit .masonry__item .project-thumb img { max-width: 100%; height: auto; width: auto; display: block; }
+      }
+
+      /* ========== MOBILE & RESPONSIVE ========== */
+      @media (max-width: 991px) {
+        .background-image-holder { min-height: 28vh !important; }
+        section.bg-burgundy[style*="padding: 60px"],
+        section[style*="padding: 60px 0"] { padding: 48px 0 !important; }
+        .main-container .container { padding-left: 20px; padding-right: 20px; }
+        h1.text-center { font-size: 1.75rem; margin-bottom: 0.75em; }
+        #pack .feature-3.boxed { margin-bottom: 1.25rem; }
+        #submit section.bg-burgundy { padding: 48px 0 !important; }
+      }
+      @media (max-width: 767px) {
+        html, body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+        body { margin-top: 0; margin-bottom: 40px; }
+        /* Nav bar: fixed on phone (burgundy from global styles) */
+        .nav-container { position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; z-index: 9999 !important; }
+        .main-container > section.height-100.imagebg:first-of-type { margin-top: 56px !important; min-height: 24vh !important; height: auto !important; position: relative !important; transform: none !important; overflow: hidden !important; }
+        /* Hero image: scrolls with page (not fixed) so it only shows in hero section and does not appear behind other content */
+        .main-container .height-100.imagebg .background-image-holder { background-image: none !important; background: transparent !important; opacity: 1 !important; position: relative !important; top: auto !important; left: auto !important; right: auto !important; width: 100% !important; height: auto !important; min-height: 24vh !important; z-index: 0 !important; overflow: hidden !important; transform: none !important; -webkit-transform: none !important; }
+        .main-container .height-100.imagebg .background-image-holder img { display: block !important; width: 100% !important; max-width: 100% !important; height: auto !important; min-height: 24vh !important; object-fit: cover !important; object-position: center top !important; }
+        .main-container > section:not(.height-100.imagebg) { position: relative; z-index: 1; }
+        .main-container > section:not(.height-100.imagebg):not(.bg-burgundy) { background-color: #ffffff !important; }
+        /* MCPe section image (below nav / "MCPe WORD") */
+        #mcpe img, .tab__content#mcpe .switchable img { max-width: 100% !important; width: 100% !important; height: auto !important; display: block !important; }
+        .tab__content#mcpe .switchable .col-md-6:first-child { overflow: hidden; padding-left: 0; padding-right: 0; }
+        .main-container img:not(.nav-logo):not(.preloader-logo) { max-width: 100%; height: auto; }
+        .background-image-holder img { width: 100%; height: auto; object-fit: cover; object-position: center; }
+        .nav-container img.nav-logo { height: 48px !important; max-height: 48px !important; }
+        .nav-container .bar .container { padding-left: 16px; padding-right: 16px; }
+        .main-container .container,
+        .main-container .tab__content .container,
+        #ques.container { padding-left: 16px !important; padding-right: 16px !important; max-width: 100% !important; }
+        .main-container section .container { padding-left: 16px; padding-right: 16px; }
+        section[style*="padding: 60px 0"] { padding: 36px 0 !important; }
+        section.bg-burgundy[style*="padding: 60px"] { padding: 36px 0 !important; }
+        section.height-100 .background-image-holder { min-height: 24vh !important; }
+        h1, .h1 { font-size: 1.5rem !important; line-height: 1.3; }
+        h1.text-center { font-size: 1.5rem !important; margin-bottom: 0.6em; }
+        h2 { font-size: 1.25rem !important; }
+        h3, .h3 { font-size: 1.15rem !important; }
+        .switchable .row { flex-direction: column; }
+        .switchable .col-md-6:first-child img { max-width: 100%; height: auto; margin-bottom: 1rem; }
+        .switchable .col-md-6 .swichable__text,
+        .switchable .col-md-6 .switchable__text { text-align: left; padding: 0; }
+        .switchable .col-md-6 .swichable__text h5,
+        .switchable .col-md-6 .swichable__text p { font-size: 0.95rem; line-height: 1.6; }
+        #time .process-1 { padding: 1.5rem 0; }
+        #time .process__item { padding-left: 2.5rem !important; padding-right: 0 !important; margin-left: 0 !important; width: 100% !important; text-align: left !important; }
+        #time .process__item h4 { font-size: 1rem; margin-bottom: 0.25rem; }
+        #time .process__item a { font-size: 0.85rem; word-break: break-word; display: inline-block; margin-top: 0.25rem; }
+        #time .process__item br + a { margin-top: 0.5rem; }
+        #pack .row { margin-left: -8px; margin-right: -8px; }
+        #pack .col-md-4 { flex: 0 0 100%; max-width: 100%; padding-left: 8px; padding-right: 8px; margin-bottom: 1rem; }
+        #pack .feature-3.boxed { margin-bottom: 0.5rem; padding: 1.25rem !important; }
+        #pack .feature-3.boxed .h1--large { font-size: 1.5rem !important; }
+        #pack .feature-3.boxed h4 { font-size: 1rem !important; }
+        #pack .feature-3.boxed p, #pack .feature-3.boxed a { font-size: 0.9rem !important; }
+        #ques { padding-left: 16px !important; padding-right: 16px !important; }
+        #ques h1 { font-size: 1.5rem !important; }
+        #ques .accordion__title { padding: 0.85em 1em !important; }
+        #ques .accordion__title .h5 { font-size: 0.85em !important; }
+        #ques .accordion li.active .accordion__content > * { padding: 1em 1em 1em 1.25em !important; }
+        #ques .accordion__content a, #ques .accordion__content p { font-size: 0.875rem !important; word-wrap: break-word; overflow-wrap: break-word; }
+        #submit .masonry > p { font-size: 0.95rem; padding: 0 0.5rem; word-wrap: break-word; overflow-wrap: break-word; }
+        #submit .col-sm-15 { width: 100%; max-width: 100%; flex: 0 0 100%; padding: 0 16px; }
+        #submit .submit-btn-link { display: block; width: 100%; max-width: 280px; margin: 16px auto; padding: 14px 24px; font-size: 1rem; text-align: center; box-sizing: border-box; }
+        #submit .masonry__container.row { margin-left: -4px; margin-right: -4px; display: flex !important; flex-wrap: wrap !important; justify-content: center !important; }
+        #submit .masonry__item { flex: 0 0 33.333% !important; max-width: 33.333% !important; padding: 0 4px 1rem !important; }
+        #submit .masonry__item .project-thumb img { max-width: 120px; width: 120px; height: 120px; object-fit: cover; margin: 0 auto; }
+        #submit .masonry__item h4 { font-size: 0.9rem !important; }
+        #submit .masonry__item span { font-size: 0.8rem !important; line-height: 1.3 !important; }
+        #mc.container { padding-left: 16px !important; padding-right: 16px !important; }
+        #mc .tabs-container.tabs--vertical .tabs { display: block; }
+        #mc .tabs-container.tabs--vertical .tabs li { display: block; width: 100%; margin-bottom: 0.5rem; }
+        #mc .tabs-container.tabs--vertical .tabs .tab__title { padding: 0.75em 1em; font-size: 0.95rem; }
+        #mc .tabs-container.tabs--vertical .tab__content { padding: 1em 1em 1em 1.25em !important; font-size: 0.9rem; line-height: 1.6; }
+        #contacts .container { padding-left: 16px; padding-right: 16px; }
+        #contacts .btn--lg { display: inline-block; padding: 12px 24px; font-size: 0.95rem; }
+        .memorial-section { padding: 48px 0 !important; }
+        .memorial-section .container { padding-left: 16px !important; padding-right: 16px !important; }
+        .memorial-card { padding: 28px 20px !important; }
+        .memorial-card img[style*="220px"] { width: 160px !important; height: 160px !important; }
+        .memorial-card h2 { font-size: 1.25rem !important; }
+        .memorial-card h3 { font-size: 1.2rem !important; }
+        .memorial-card p { font-size: 0.9rem !important; }
+        .footer-white { padding: 36px 16px 24px !important; }
+        .footer-white .footer-logo-wrap { padding: 16px 20px; }
+        .footer-white .footer-logo-wrap img { max-width: 100px !important; }
+        .footer-white p { font-size: 0.9rem !important; padding: 0 8px; }
+        .side-menu .menu-vertical { padding: 0 1rem; }
+        .side-menu .menu-vertical li a { padding: 0.6em 0; font-size: 1rem; }
+      }
+      @media (max-width: 480px) {
+        h1, .h1 { font-size: 1.35rem !important; }
+        #time .process__item { padding-left: 2rem !important; }
+        #submit .submit-btn-link { max-width: 100%; padding: 14px 16px; }
+        #submit .masonry__item { flex: 0 0 50% !important; max-width: 50% !important; }
+        #submit .masonry__item .project-thumb img { max-width: 100px; width: 100px; height: 100px; }
+        #submit .masonry__item h4 { font-size: 0.85rem !important; }
+        #submit .masonry__item span { font-size: 0.75rem !important; }
+      }
+    </style>
+  </head>
+  <body style="background-color: #fafafa" class=" ">
+    <div id="page-preloader">
+      <div class="preloader-inner">
+        <img class="preloader-logo" src="img/logo awan.png" alt="" />
+        <div class="preloader-spinner"></div>
+      </div>
+    </div>
+    <a id="start"></a>
+    <div class="nav-container">
+      <nav
+        class="bar bar-toggle bar--transparent bar--absolute"
+        data-fixed-at="200"
+      >
+        <!--                <img class="logo" alt="logo"  src="img/White%20.png" />-->
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col">
+              <div class="bar__module">
+                <a href="index.html">
+                  <img
+                    class="logo nav-logo"
+                    alt="logo"
+                    src="img/logo awan.png"
+                  />
+                  <!--                        <img class="logo" alt="logo"  src="img/Black(1).png"  />-->
+                  <!--                                    <img class="logo logo-white" alt="logo" src="img/logo-white.png" />-->
+                </a>
+              </div>
+              <!--end module-->
+            </div>
+            <div class="col d-flex justify-content-end">
+              <div class="bar__module">
+                <a
+                  class="menu-toggle pull-right"
+                  href="#"
+                  data-notification-link="sidebar-menu"
+                >
+                  <i class="stack-interface stack-menu"></i>
+                </a>
+              </div>
+              <!--end module-->
+            </div>
+            <!--end columns-->
+          </div>
+          <!--end of row-->
+        </div>
+        <!--end of container-->
+      </nav>
+      <div
+        class="notification pos-right pos-top side-menu bg--white"
+        data-notification-link="sidebar-menu"
+        data-animation="from-right"
+      >
+        <div class="side-menu__module pos-vertical-center text-right">
+          <ul class="menu-vertical">
+            <li>
+              <a class="inner-link" href="#start">Home</a>
+            </li>
+            <li>
+              <a class="inner-link" href="#mcpe">MCPe Word</a>
+            </li>
+
+            <li>
+              <a class="inner-link" href="#mc">MC Life and Conditions</a>
+            </li>
+            <li>
+              <a class="inner-link" href="#time">Process and Timeline</a>
+            </li>
+            <li>
+              <a class="inner-link" href="#pack">Application Package</a>
+            </li>
+            <li>
+              <a class="inner-link" href="#ques">Questionnaire</a>
+            </li>
+            <li>
+              <a class="inner-link" href="#submit"
+                ><strong class="color--success">Submit</strong></a
+              >
+            </li>
+            <li>
+              <a class="inner-link" href="#contacts">Contacts</a>
+            </li>
+            <!--<li>
+                            <a class="inner-link" href="#round1Applicants"> Round 1&2 Applicants</a>
+                        </li>
+                        <li>
+                            <a class="inner-link" href="#round3Applicants"> Round 3 Applicants</a>
+                        </li>
+                        <li>
+                            <a class="inner-link" href="#round4Applicants"> Round 4 Applicants</a>
+                        </li>
+                        <li>
+                            <a class="inner-link" href="#round4Applicants"> Round 4 Applicants</a>
+                        </li>
+                        <li>
+                            <a class="inner-link" href="#round5Applicants"> Round 5 Applicants</a>
+                        </li>-->
+          </ul>
+        </div>
+
+        <!--end module-->
+        <!--
+                <div class="side-menu__module pos-bottom pos-absolute col-12 text-right">
+                    <ul class="social-list list-inline text-right list--hover">
+                        <li>
+                            <a href="#">
+                                <i class="socicon socicon-google icon icon--xs"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="socicon socicon-twitter icon icon--xs"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="socicon socicon-facebook icon icon--xs"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="socicon socicon-instagram icon icon--xs"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+-->
+      </div>
+    </div>
+    <div class="main-container">
+      <section class="height-100 imagebg parallax parallax-disable-mobile" data-overlay="5">
+        <div class="background-image-holder">
+          <img alt="background" src="img/Direction sharaf 26.27.png" fetchpriority="high" />
+        </div>
+        <div class="container pos-vertical-center">
+          <div class="row">
+            <div class="col-md-12 typed-headline">
+              <!-- <center>  -->
+              <!-- <span class="h1 type--bold inline-block">AIESEC IN EGYPT </span>
+                               <span style="color:#7D221F" class="h1 inline-block type--bold typed-text typed-text--cursor color--primary" data-typed-strings="MC 21'22' ">
+                                     </span> -->
+
+              <!-- </center> -->
+            </div>
+          </div>
+          <!--end of row-->
+        </div>
+        <!--end of container-->
+      </section>
+
+      <section style="background-color: #ffffff; padding: 60px 0;">
+        <div class="tab__content" id="mcpe">
+          <section
+            class="space--sm unpad--bottom switchable text-center testimonial testimonial-1"
+          >
+            <h1>MCPe WORD</h1>
+          </section>
+          <section
+            class="space--sm unpad--bottom switchable testimonial testimonial-1"
+          >
+            <div class="container">
+              <div class="row" style="justify-content: space-around;
+    align-items: center;">
+                <div class="col-md-6 col-lg-5">
+                  <img alt="Image" src="img/sharaf.jpeg" loading="lazy" />
+                </div>
+                <div class="col-md-6">
+                  <div class="swichable__text">
+                    <h3><strong>Youssef Sharaf</strong></h3>
+                    <h5>
+                      <p>
+                        The future of <strong>AIESEC</strong> in Egypt does not start tomorrow.<br>
+                        It starts <strong>today</strong>.<br>
+                        We are standing at an <strong>inflection point</strong>, a moment where the choices we make now will define who we become.<br>
+                        This is not a term of maintenance. It is a term of courage, decision, and impact.<br>
+                        As we prepare for the <strong>26.27 term</strong>, I am calling on passionate and driven young leaders who are ready to step forward not for a title, but to lead at this <strong>inflection point</strong> and shape the future.<br>
+                        Being part of the <strong>MC 26.27</strong> means choosing to be <strong>indispensable</strong> to this country. It means empowering young people, creating meaningful exchanges, and turning potential into real impact.<br>
+                        At every <strong>inflection point</strong>, there is a choice<br>
+                        to stay comfortable or to grow,<br>
+                        to maintain or to matter.<br>
+                        The future of <strong>AIESEC</strong> in Egypt is not something we wait for.<br>
+                        It is something we build together.<br>
+                        If you believe this country deserves more,<br>
+                        if you believe young people are the key,<br>
+                        and if you are ready to be part of the <strong>inflection point</strong>, then this call is for you.
+                      </p>
+                    </h5>
+                  </div>
+                </div>
+              </div>
+              <!--end of row-->
+            </div>
+            <!--end of container-->
+          </section>
+        </div>
+
+        <!--end of container-->
+      </section>
+
+      <div class="tab__content">
+        <!-- <section class=" ">
+                                <div class="container" id="competencies">
+                                    <h1 class="text-center">Competencies</h1>
+                                    <div class="row">
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Self-Driven</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                    
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Authentic</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Responsible</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Communicator</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Open for Learnings</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Growth Mindset</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Data Driven</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Agile</h5>
+                                                <p class="text-center">
+                                                    
+                                                </p>
+                                               
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Empathetic</h5>
+                                                <p class="text-center">
+                                                </p>
+                                                
+                                            </div>
+                                            
+                                        </div>
+                                         <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Team Player</h5>
+                                                <p class="text-center">
+                                                </p>
+                                                
+                                            </div>
+                                            
+                                        </div>
+                                        <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                                <h5 class="text-center">Decision Maker</h5>
+                                                <p class="text-center">
+                                                </p>
+                                                
+                                            </div>
+                                            
+                                        </div>
+                                          <div class="col-sm-3">
+                                            <div class="feature feature--featured feature-2 boxed boxed--border">
+                                               
+                                                <h5 class="text-center">Innovative</h5>
+                                                <p class="text-center">
+                                                </p>
+                                                
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                                
+                            </section>-->
+      </div>
+      <section class="bg-burgundy" style="background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #1a0000 100%); padding: 60px 0;">
+      <div class="container col-md-12 marign" id="mc">
+        <h1 class="text-center">MC Life and Conditions</h1>
+
+        <div class="tabs-container tabs--vertical">
+          <ul class="tabs">
+            <li class="active">
+              <div class="tab__title">
+                <span class="h5">TEAM DATES</span>
+              </div>
+              <div class="tab__content">
+                - Must be available physically at the MC office no later than 15th of May <br />
+                - Must be available virtual/physical transition starting from 1st of May <br />
+                - The MC term officially starts from the 1st of August 2026 till the 31st of July 2027 which is a total period of 12 months and one extra paid shadowing month (July of 2027)<br />
+              </div>
+            </li>
+            <li>
+              <div class="tab__title">
+                <span class="h5">SALARIES</span>
+              </div>
+              <div class="tab__content">
+                MC members' Salary is up to 10,000 EGP/month, part of it will be based on KPI's and another on MOS based on 26|27 financial Budget
+              </div>
+            </li>
+            <li>
+              <div class="tab__title">
+                <span class="h5">WORKING CONDITIONS</span>
+              </div>
+              <div class="tab__content">
+                The MC office is located in New Maadi along with MC Flat, where working spaces, internet and other essential facilities are provided. Traveling for the sake of Serving AIESEC in Egypt will be covered based on 26|27 financial Budget
+              </div>
+            </li>
+            <!--
+        <li>
+			<div class="tab__title">
+				<span class="h5">Internal &amp; External Representation</span>
+			</div>
+			<div class="tab__content">
+				Represent AIESEC in Egypt as an entity in events and meetings. Track and manage MC main accounts. Support in product development and in creating strategies for external relations. Internally represent AIESEC in Egypt in global and national plenary and with our main IR partners and alumni body.
+			</div>
+		</li>
+        <li>
+			<div class="tab__title">
+				<span class="h5">Governance</span>
+			</div>
+			<div class="tab__content">
+				Manage Supervisory Group. Send reports and implement outputs from SG Meetings. Make sure that constitution and compendium are being followed accordingly. Facilitate and participate in CSN meetings. Deliver all requirements for AIESEC in Egypt's membership criteria.
+			</div>
+		</li>
+-->
+          </ul>
+        </div>
+        <!--end of tabs container-->
+      </div>
+      </section>
+      <!--end of tabs container-->
+
+      <div class="tab__content">
+        <section style="background-color: #ffffff; padding: 60px 0;">
+          <div class="container" id="time">
+            <h1 class="text-center">Process and Timeline</h1>
+            <p class="text-center" style="margin-bottom: 1.5em; font-weight: 600; color: #7D221F;">First Round Application DDL</p>
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="process-1">
+                  <div class="process__item">
+                    <h4>DDL Letter of Intent</h4>
+                    <a href="#submit" class="color--error">
+                      29th of April 2026, 11:59 PM GMT+2<br />Your Application won't be eligible
+                      without submitting LoI </a
+                    ><br />
+                    <a
+                      href="https://forms.gle/oX2k3r6GKKhyWNSK7"
+                      target="_blank"
+                      class="color--primary-1"
+                      >SUBMIT HERE</a
+                    >
+                  </div>
+                  <div class="process__item">
+                    <h4>DealLine Early bird</h4>
+                    <a href="#submit" class="color--error">
+                      1st of May 2026, 11:59 PM GMT+2</a
+                    ><br />
+                    <a
+                      href="https://forms.gle/jpAS6aTieRvPGpxs5"
+                      target="_blank"
+                      class="color--primary-1"
+                      >SUBMIT HERE</a
+                    >
+                  </div>
+                  <div class="process__item">
+                    <h4>Deadline Round 5</h4>
+                    <a href="#submit" class="color--error">
+                      1st of May 2026, 11:59 PM GMT+2</a
+                    ><br />
+                    <a
+                      href="https://forms.gle/jpAS6aTieRvPGpxs5"
+                      target="_blank"
+                      class="color--primary-1"
+                      >SUBMIT HERE</a
+                    >
+                  </div>
+                  <div class="process__item">
+                    <h4>Vote of confidence</h4>
+                    <a>2-3rd of May 2026</a>
+                  </div>
+                  <div class="process__item">
+                    <h4>Interviews</h4>
+                    <a>4th of May 2026</a>
+                  </div>
+                </div>
+                <!--end process-->
+              </div>
+            </div>
+            <!--end of row-->
+          </div>
+          <!--end of container-->
+        </section>
+      </div>
+      <div class="tab__content">
+        <section class="text-center bg-burgundy" style="background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #1a0000 100%); padding: 60px 0;">
+          <div class="container" id="pack">
+            <h1 class="text-center">Application Package</h1>
+            <div class="row justify-content-center">
+              <div class="col-md-12 col-lg-12">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">1.</span>
+                      <h4>Biography</h4>
+                      <p>Tell us more about yourself in one A4 PDF page max.</p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <!--
+                                                <div class="col-md-4">
+                                                    <div class="feature feature-3 boxed boxed--lg boxed--border">
+                                                        <span class="h1 h1--large">2.</span>
+                                                        <h4>Personality Tests</h4>
+                                                        <br>
+
+                                                        <a href="https://similarminds.com/embj.html">
+                                                            1. Enneagram </a>
+                                                        <br>
+                                                        <a href="https://www.16personalities.com/free-personality-test">2. MBTI</a><br>
+                                                        <a>Both test results should be in one PDF.</a>
+                                                                                                                
+                                                    </div>
+                                                    end boxed
+                                                </div>
+-->
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">2.</span>
+                      <h4>Blank Paper Challenge</h4>
+                      <p>
+                        In one page PDF propose &amp; give an answer to the
+                        biggest question that you have for AIESEC in Egypt
+                        today.
+                      </p>
+                    </div>
+
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">3.</span>
+                      <h4>Executive summary</h4>
+
+                      <p>One page PDF summary of your entire application.</p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">4.</span>
+                      <h4>CV</h4>
+                      <p>One A4 PDF page max.</p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">5.</span>
+                      <h4>Personal Photo</h4>
+                      <p>
+                        It will be used in the Candidates Announcement, if you
+                        pass application phase.
+                      </p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">6.</span>
+                      <h4>Introduction Video</h4>
+                      <p>
+                        4 to 7 mins CREATIVE introduction video with your
+                        personal Introduction:<br />
+                        why are you applying for MC and strategy executive
+                        summary presentation. <br />Please upload to Youtube or
+                        drive and provide the link in a PDF.
+                      </p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">7.</span>
+                      <h4>Endorsement Letters</h4>
+                      <p>
+                        <a>1. Someone you led</a><br />
+                        <a>2. Someone who led you</a><br />
+                        <a>3. A team mate</a><br />
+                        <a>4. External (No AIESEC affiliation)</a><br />
+                      </p>
+                      <p class="color--error">
+                        The letters must have signature, email and WhatsApp
+                        number for contact and to be submitted in PDF format
+                        <br />
+                        MC AWAN WILL NOT ENDORSE APPLICANTS <br />
+                        Endorsements should be 1 PDF Page maximum
+                      </p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">8.</span>
+                      <h4>Application questionnaire</h4>
+                      <p>
+                        <a>1. All questions must be answered in the same PDF</a
+                        ><br />
+                        <a>3. Minimum font size is 10</a>
+                        <br />
+                        <a
+                          >4. You have maximum 12 pages. Cover page isn't
+                          included</a
+                        ><br />
+                        <a
+                          >5. There are 9 specific blocks of questions separated
+                          in the roles of AIESEC in Egypt. Each block has
+                          several questions, in which the candidate will choose
+                          1 question per block to answer. All of the blocks need
+                          to be answered and the candidate must choose 1 block
+                          in which he/she must answer the full block. The 2
+                          general blocks (I am a leader &amp; I am an AIESECer) must be fully answered
+                        </a>
+                        <br />
+                      </p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">9.</span>
+                      <h4>Direction</h4>
+                      <p>
+                        Structure a proposal that reflects your vision as MC
+                        candidate for the 25.26 term, for the main role you are
+                        applying for.<br />
+                        Should be submitted in PDF format
+                      </p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                  <div class="col-md-4">
+                    <div
+                      class="feature feature-3 boxed boxed--lg boxed--border"
+                    >
+                      <span class="h1 h1--large">10.</span>
+                      <h4>Roadmap</h4>
+                      <p>
+                        Propose a roadmap for AIESEC in Egypt for the next 3 years for the department you are applying for.<br />
+                        Should be submitted in PDF format
+                      </p>
+                    </div>
+                    <!--end boxed-->
+                  </div>
+                </div>
+                <!--end of row-->
+              </div>
+            </div>
+            <!--end of row-->
+          </div>
+          <!--end of container-->
+        </section>
+      </div>
+      <section style="background-color: #ffffff; padding: 60px 0;">
+      <div class="container col-md-12 marign" id="ques">
+        <h1 class="text-center">Questionnaire</h1>
+        <p class="text-center" style="color: #666; max-width: 560px; margin: 0 auto 2em; font-size: 1em; line-height: 1.6;">Answer the questions in your application PDF. Choose one question per block to answer; pick one block to answer in full. The two general blocks must be fully answered.</p>
+        <section class="switchable">
+          <div class="container">
+            <div class="row justify-content-between">
+              <div class="col-md-12 switchable__text">
+                <ul class="accordion accordion-1">
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">I AM A LEADER</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Who are you? What do you aspire to become through AIESEC? Why are you applying for MC 26.27 of AIESEC in Egypt?</a><br />
+                        <a>2. What are your key strengths and weaknesses? What are your top 3 personal values and unique contributions? How will they influence your term, the AIESEC Egypt network, and the MC Team?</a><br />
+                        <a>3. Please mention your previous AIESEC Experiences and Mention 3 achievements, and 3 failures from your AIESEC journey.</a><br />
+                        <a>4. What is your leadership style and how will it affect AIESEC in Egypt?</a><br />
+                        <a>5. If you would choose a leader, dead or alive to represent you, who would he/she be? Find 5 similarities and explain how and why you see yourselves matching?</a><br />
+                        <a>6. If you were given the chance to lead the world for 1 month, what would you do, what would you change from the past and what would you change for the future?</a><br />
+                        <a>7. AIESEC often encounters changes and challenges. How do you demonstrate adaptability and resilience as a team member when facing unexpected situations? Describe your role within the next MC team. How do you contribute to positive team dynamics and a collaborative working environment?</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">I AM AN AIESECER</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Evaluate the impact of MC teams, 22|23, 23|24, 24|25 25|26 national strategies, and their implementation in the network.</a><br />
+                        <a>2. What have we learned as a global network from AIESEC 2015 , 2020 and 2025 mid-term ambitions? And what were the learnings?</a><br />
+                        <a>3. Evaluate A2030 statements. Which statement should AIESEC in Egypt focus on and what should be the role of AIESEC in Egypt as the biggest entity in the global plenary for A2030?</a><br />
+                        <a>4. Study the graph of growth and decline trends in the number of exchanges AIESEC Egypt delivered from the year 2015 till 2025, and provide the reasons, external or internal for growth or decline (in one sentence for each year).</a><br />
+                        <a>5. Create a 1-year detailed plan with a timeline of how AIESEC in Egypt becomes more relevant and starts to impact Egypt through every single exchange we do including the issues you will work on?</a><br />
+                        <a>6. How do you envision, AIESEC in Egypt will be remembered for the 2026|2027 term? Describe the main achievements and milestones for the team.</a><br />
+                        <a>7. AIESEC is a global organization. How has being an AIESECer broadened your global perspective and understanding of international issues? (Include all the crisis that are occurring in the world recently)</a><br />
+                        <a>8. What aspects of being an AIESECer bring you the most fulfillment and satisfaction? How do you find purpose in your contributions to the organization? What are new things you want to see happening in the Organization</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">ORGANIZATIONAL AND LONG TERM STRATEGY AND DEVELOPMENT</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Assess AIESEC in Egypt culture and propose the culture you want to implement, including a change management plan</a><br />
+                        <a>2. Conduct an analysis of the current strengths, weaknesses, and both Exchange and health performance, of each of the 19 Local Committees (LCs) within AIESEC in Egypt. Outline your specific proposed strategies for each LC growth, considering their unique characteristics. How will you tailor support to address the specific needs and challenges of each LC?</a><br />
+                        <a>3. If you will design a new product tiering system for AIESEC in Egypt, what will be the most relevant metrics that would ensure the growth of AIESEC Egypt's LCs? What will be the KPIs and MoS of each element in the metrics?</a><br />
+                        <a>4. How can we create a better R&R system for AIESEC Egypt that can improve AIESEC Egypt membership performance in all products and back office, while maintaining healthy competition between the network?</a><br />
+                        <a>5. Create a detailed timeline to make AIESEC Egypt top 1 globally, including (not limited to): National, local, and global conferences, Operational and functional visits, LCPs, and EBs selection process and transition.</a><br />
+                        <a>6. Evaluate the current network management &amp; services, how would you evolve them for the next term. Mention at least 2 possible improvements &amp; evolutions you would bring to it for the term 26.27?</a><br />
+                        <a>7. How will you ensure the involvement of our network in the entity's direction in order to have a quite powerful direction that the entity goes for?</a><br />
+                        <a>8. Considering the current OD Model of AIESEC in Egypt, answer the following questions: [Answer this only if you're applying for OD head]. a. How do you evaluate the current model? b. Define the possible improvements &amp; evolutions you would bring to it.</a><br />
+                        <a>9. Create a full market research for Egypt's campuses Mention potential 5 markets from the universities of Egypt, that you see as potential to expand in, and provide a detailed plan on how these markets can turn into a startup in 6 months, including and not limited to: timeline, HR, and physical and digital access, and goals for each market expansion. [Answer only if you're applying for Expansions only]</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">HUMAN RESOURCES MANAGEMENT</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. How do you see the impact of Membership experience on AIESEC in Egypt? How can you capitalize on the MX / TM processes (funnel journey)?</a><br />
+                        <a>2. A consumer-flow-based consumer Journey review for all AIESEC member durations. What are the main gaps and changes we need to make? Set the action plan for its implementation and describe the synergy's role in making this happen.</a><br />
+                        <a>3. If you design a new performance system, what will be the deliverables of this system and the metrics that would evaluate and assess our members' performance as well as solve the gaps they possess?</a><br />
+                        <a>4. Create a Profiling system for AIESEC in Egypt Membership.</a><br />
+                        <a>5. Assess the level of education for AIESEC Egypt membership and how can we ensure delivering basic general and functional education for every single member in AIESEC Egypt, and how can we utilize local conferences to ensure that? (Utilization plan for Impact)</a><br />
+                        <a>6. Create a detailed internal communication plan for AIESEC Egypt that can help in implementing your vision for membership experience and increase performance, highlighting the campaign's messages, timeline, and channels.</a><br />
+                        <a>7. How do you plan to develop and implement programs that support the continuous development of AIESEC members, ensuring a pipeline of future leaders?</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">ORGANIZATIONAL HEALTH AND MANAGEMENT</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. What does it mean to you to have all entities sustainable? Based on your answer, how do you assess overall AIESEC's sustainability currently? Why do you think that it is this way?</a><br />
+                        <a>2. What are the main risks and potential crises that might affect AIESEC in the near future? How would you avoid/ minimize their impact on the entity?</a><br />
+                        <a>3. What are the biggest challenges in finance and legal in 25.26? How would you overcome them in the year 26.27?</a><br />
+                        <a>4. What would be the key indicators you would measure from all entities to know how healthy is AIESEC? How would you collect data? What is the analysis you would do with the data?</a><br />
+                        <a>5. Propose 3 plan supporting the growth in the operational income.</a><br />
+                        <a>6. Create a utilization plan for EFB and draw the line between the responsibilities of MC and EFB in financial management.</a><br />
+                        <a>7. Create a detailed investment framework for AIESEC in Egypt Locally and nationally</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">ORGANIZATIONAL PRODUCT AND STRATEGY</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Choose an ELD Product (In case you apply for OGT/IGT, Consider them as two separate products [GTa &amp; GTe]): if you are applying for the Head of exchange role you will need to answer for all 6 ELD Products<br />
+                        &nbsp; a. Do a funnel analysis for the product. What are the main gaps in the funnel? What do we need to change to fix these gaps? Set an action plan for the implementation of these changes and describe the required synergies for ensuring this happens<br />
+                        &nbsp; b. Do a supply and demand analysis for the product. What are our main IR partners, and their performance together on each phase in the customer flow? Define the top 5 IRs and the strategies to grow with them. Define the main focus projects *in case you apply for ICX*, and how you will maximize the utilization of the market.<br />
+                        &nbsp; c. Study the growth of the product and our market share over the past 5 years, and analyze what makes top entities in this year have this market share. Provide at least 3 ideas to take the biggest market share in the next year.<br />
+                        &nbsp; d. How are you going to ensure the best experience for all your stakeholders (youth and partners), and how to ensure a minimum of 95% standard delivery in your program and NPS score 10?<br />
+                        &nbsp; e. Mention 5 potential entities from the international network to grow with, create a utilization plan for each of them, and calculate the ROI of the financial investments for the ceederships if needed.</a><br />
+                        <a>2. What are the key areas of responsibility of a Product Head? Benchmark with at least three examples from external organizations and identify how those external examples could be implemented in AIESEC.</a><br />
+                        <a>3. Do your network management planning for 26.27 Take into consideration routine, capacity building, communication, and touch-points.</a><br />
+                        <a>4. Analyze our market share and how we can take a higher percentage from it, state numerical analysis, major competitors, and action steps that will grow this percentage per product.</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">STRATEGIC PARTNERSHIP AND PORTFOLIO EVALUATION</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Provide detailed plans to align and utilize the current products. For each product separately.</a><br />
+                        <a>2. How can AIESEC in Egypt be branded as a leadership development organization through partnerships? What will your contribution be like? What kind of partnerships will make this happen?</a><br />
+                        <a>3. How can the PR department support operational upscaling and help by finding solutions to make more exchanges through partnerships? Please provide a minimum of 5 ideas, regardless of the number of openings.</a><br />
+                        <a>4. Do a SWOT analysis of the current EwA initiatives, mention if these initiatives help upscale operations. What are the strategies to create initiatives that ensure offline exposure for the organization? Evaluate the current initiatives: what should be added and changed? [Answer only if you're applying for the PR role]</a><br />
+                        <a>5. How has AIESEC's portfolio of activities evolved over the years? Can you highlight key milestones or changes in the organization's focus areas?</a><br />
+                        <a>6. How does AIESEC gather feedback from its stakeholders regarding its portfolio of activities? Have there been instances where stakeholder input led to adjustments in the organization's offerings?</a><br />
+                        <a>7. A. Evaluate the current B2B performance in terms of opens and propose three strategies to enhance the department's contribution. [Answer only if you're applying for B2BX role] B. Evaluate the current BD performance in terms of opens and propose three strategies to enhance the department's contribution. [Answer only if you're applying for BD role] C. Evaluate the current BDM performance in terms of opens and propose three strategies to enhance the department's contribution. [Answer only if you're applying for BDM role] D. Evaluate the current B2B, BD, BDM, PR performance in terms of opens and propose three strategies to enhance the department's contribution. [Answer only if you're applying for PR role]</a><br />
+                        <a>8. By the end of your term, what should be different about AIESEC Egypt's PR?</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                        <span class="h5">BRAND EXPERIENCE</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Make a SWOT analysis of each social media channel of AIESEC in Egypt and create 3 strategies for each of them to increase engagement rates with an implementation timeline. [Answer only if you're applying for Marketing role]</a>
+                        <br />
+                        <a>2. Create a lead nurturing strategy: What are the possible channels that can increase our engagement with the new generation? [Answer only if you're applying for Marketing role]</a><br />
+                        <a>3. Make a SWOT analysis for our offline marketing. Mention at least three strategies of offline marketing from the external market and how we integrate them in AIESEC in Egypt. [Answer only if you're applying for B2C &amp; Marketing role]</a><br />
+                        <a>4. Evaluate the last 2 years of SU, SU2APL, SU2APD data for offline attraction. Mention reasons and gaps, and provide 3 main projects and strategies to enhance the conversions. [Answer only if you're applying for a B2C role. Please explain briefly how you'll make sure your commission also implements these strategies and increases their operational volume]</a><br />
+                        <a>5. Provide a detailed assessment of the campus state of AIESEC in Egypt. Provide at least three strategies on how to access 100% of Egypt's campuses for PR and BD partners.</a><br />
+                        <a>6. Provide 4 strategies to increase our ICX online attraction. [Answer only if you're applying for Marketing role]</a><br />
+                        <a>7. Develop a strategy for building and sustaining relationships with media partners. Include a breakdown of the potential benefits of these partnerships and our unique value proposition to them.</a><br />
+                        <a>8. Assess the digital marketing we do in AIESEC in Egypt, mentioning at least three strategies for brand positioning online for all of our current social media platforms and potential online social media platforms. [Answer only if you're applying for Marketing role]</a><br />
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="accordion__title">
+                      <span class="h5">ORGANIZATIONAL SYSTEM AND DIGITAL EXPERIENCE</span>
+                    </div>
+                    <div class="accordion__content">
+                      <p class="color--primary-1 text-left">
+                        <a>1. Which external technology trends should AIESEC capitalize on in the upcoming years? Propose at least two concrete initiatives that would incorporate that trend inside of our technology strategy. Choose one of them and provide a plan for how you will implement it in the entity next year.</a><br />
+                        <a>2. Mention all types of Data that we gather and use in AIESEC in Egypt, How to visualize this data to have the best analysis for all operations and resources we have. How does this impact AIESEC in Egypt for the next year? and provide 3 new ideas to change our data management plan</a><br />
+                        <a>3. If you choose one thing (whatever it is, a platform or a project) to work on throughout the term, what is it? And how this will impact AIESEC in Egypt in its next term vision, to help it be in its next stage.</a><br />
+                        <a>4. Mention all types of users that use our platforms. Provide a detailed analysis for all the platforms at least but not limited to their user experience and their features. Mention how it can be improved.</a><br />
+                        <a>5. If you have the budget to invest and have IM production from a Solutions company how will you utilize it?</a><br />
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--end of tabs container-->
+      </div>
+      </section>
+      <!--end of tabs container-->
+      <section id="submit" class="bg-burgundy" style="background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #1a0000 100%); padding: 60px 0;">
+        <div class="container">
+          <h1 class="text-center">Submission and Guidelines</h1>
+          <div class="masonry">
+            <p class="type--bold color--primary-1">
+              <!--<br>Early bird submission is at least 48 Hours before the final submission deadline. If you submitted in the early bird you will be eligble to take feedback about your application before the final submission.<br>-->
+            </p>
+
+            <p class="type--bold color--success">
+              Send one ".zip or .rar" file named as "MCVP_Name_Surname" with all
+              the documents in it. Make sure you create separated files for all
+              documents. The application must be written all in English. You
+              will receive a confirmation within 48 hours validating your
+              application. If the application does not fulfill all requirements,
+              the candidate may be rejected from the process.
+              <br />
+              Submit your applcation in the following form:
+            </p>
+
+            <div class="col-sm-15 text-center">
+              <a
+                href="https://forms.gle/jpAS6aTieRvPGpxs5"
+                target="_blank"
+                class="submit-btn-link"
+                >SUBMIT HERE</a
+              >
+              <!--end feature-->
+            </div>
+
+            <div class="masonry__container row">
+              <div
+                class="masonry__item col-md-4 text-center"
+                data-masonry-filter="Print"
+              >
+                <div class="project-thumb">
+                  <a href="#">
+                    <img
+                      alt="Image"
+                      class="border--round"
+                      src="img/sharaf.jpeg"
+                      loading="lazy"
+                    />
+                  </a>
+                  <h4>Youssef Sharaf</h4>
+                  <span
+                    >MCPe<br />
+                    Youssef.sharaf@aiesec.net</span
+                  >
+                </div>
+              </div>
+              <!--end item-->
+              <div
+                class="masonry__item col-md-4 text-center"
+                data-masonry-filter="Print"
+              >
+                <div class="project-thumb">
+                  <a href="#">
+                    <img
+                      alt="Image"
+                      class="border--round"
+                      src="img/Otify MCP.jpeg"
+                      loading="lazy"
+                    />
+                  </a>
+                  <h4>Omar Otify</h4>
+                  <span
+                    >MCPc <br />
+                    Omar.otify@aiesec.net</span
+                  >
+                </div>
+              </div>
+
+              <div
+                class="masonry__item col-md-4 text-center"
+                data-masonry-filter="Print"
+              >
+                <div class="project-thumb">
+                  <a href="#">
+                    <img alt="Image" class="border--round" src="img/Mahmoud Abulfath.jpeg" loading="lazy" />
+                  </a>
+                  <h4>Mahmoud Abo al fath</h4>
+                  <span
+                    >Election Manager<br />
+                    Mahmoud.sameh@aiesec.net
+                  </span>
+                </div>
+              </div>
+
+              <!--end item-->
+
+              <!--end item-->
+
+              <!--end item-->
+            </div>
+            <!--end of masonry container-->
+          </div>
+          <!--end masonry-->
+        </div>
+        <!--end of container-->
+      </section>
+
+      <section
+        id="contacts"
+        class="cover height-80 imagebg text-center"
+        data-overlay="4"
+      >
+        <div class="background-image-holder">
+          <img alt="background" src="img/MC AWAN Pic.jpeg" loading="lazy" />
+        </div>
+        <div class="container pos-vertical-center">
+          <div class="row">
+            <div class="col-md-8 col-lg-7">
+              <h1></h1>
+
+              <a
+                class="btn btn--lg"
+                target="_blank"
+                href="https://docs.google.com/spreadsheets/d/1F7E37p6g0iW_Ayu0tNZEgJO2SiOSVUdVnx-xzG1I8GY/edit#gid=1093112675"
+              >
+                <span class="btn__text"> AIESEC in Egypt Contacts </span>
+              </a>
+            </div>
+          </div>
+          <!--end of row-->
+        </div>
+        <!--end of container-->
+      </section>
+
+      <!-- Applicants Round 1 and 2 -->
+      <section style="background-color: #ffffff; padding: 60px 0;">
+        <div class="container" id="round1Applicants">
+          <h1 class="text-center">Applicants Round 1 and 2</h1>
+          <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8 text-center">
+              <a
+                href="https://drive.google.com/drive/folders/1-9mn_iB_4FmM2P9Mc5Gh3xSwIE-GO-Ti"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  alt="Applicants Round 1 and 2"
+                  class="border--round"
+                  src="img/applicants round 1 and 2.webp"
+                  loading="lazy"
+                  style="max-width: 100%; height: auto; display: block; margin: 0 auto;"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Applicants Round 3 -->
+      <section style="background-color: #ffffff; padding: 60px 0;">
+        <div class="container" id="round3Applicants">
+          <h1 class="text-center">Applicants Round 3</h1>
+          <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8 text-center">
+              <a
+                href="https://drive.google.com/drive/folders/1x9HuKmI6hzg-Qc-OLviBoARst7PNAphF"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  alt="Applicants Round 3"
+                  class="border--round"
+                  src="img/Round 3.webp"
+                  loading="lazy"
+                  style="max-width: 100%; height: auto; display: block; margin: 0 auto;"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Applicants Round 4 -->
+      <section style="background-color: #ffffff; padding: 60px 0;">
+        <div class="container" id="round4Applicants">
+          <h1 class="text-center">Applicants Round 4</h1>
+          <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8 text-center">
+              <a
+                href="https://drive.google.com/drive/folders/1ug--tttLWYetGMDbD2lI6dgeuoav8j_4"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  alt="Applicants Round 4"
+                  class="border--round"
+                  src="img/Round 4.webp"
+                  loading="lazy"
+                  style="max-width: 100%; height: auto; display: block; margin: 0 auto;"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Applicants Round 5 -->
+      <section style="background-color: #ffffff; padding: 60px 0;">
+        <div class="container" id="round5Applicants">
+          <h1 class="text-center">Applicants Round 5</h1>
+          <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8 text-center">
+              <a
+                href="https://drive.google.com/drive/u/0/folders/1D8AmxUPw72SbqfFnPud834It6v-NtHf5"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  alt="Applicants Round 5"
+                  class="border--round"
+                  src="img/Round 5.webp"
+                  loading="lazy"
+                  style="max-width: 100%; height: auto; display: block; margin: 0 auto;"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- In Loving Memory ? Youssef Khaled -->
+      <section class="space--sm memorial-section" style="background: linear-gradient(135deg, #1a0000 0%, #2d0000 50%, #1a0000 100%); padding: 80px 0;">
+        <div class="container" style="position: relative; z-index: 1;">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6 text-center">
+              <div class="memorial-card" style="background: rgba(0, 0, 0, 0.4); padding: 40px 30px; border-radius: 15px; backdrop-filter: blur(8px); border: 1px solid rgba(255, 138, 138, 0.25);">
+                <img alt="Youssef Khaled" class="border--round" src="img/yoyo.jpg" loading="lazy" style="width: 220px; height: 220px; object-fit: cover; margin: 0 auto 24px; display: block; border: 3px solid rgba(255, 138, 138, 0.6); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);" onerror="this.style.display='none'" />
+                <h2 style="margin-bottom: 12px; color: #ffffff; font-weight: 600; letter-spacing: 0.5px;">In Loving Memory</h2>
+                <h3 style="margin-bottom: 8px; color: #ff8a8a; font-weight: 600; font-size: 26px;">Youssef Khaled</h3>
+                <p style="margin-bottom: 20px; color: #ffffff; font-size: 17px; font-weight: 300;">2000 - 2025</p>
+                <p style="color: #e8e8e8; font-size: 16px; line-height: 1.8; font-style: italic; max-width: 560px; margin: 0 auto;">A brother, a friend, and a light that never fades. Your spirit remains with us, always.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section>
+        <div class="container" id="round1Applicants">
+          <h1 class="text-center">Round 1 Applications</h1>
+          <div class="masonry">
+            <div class="masonry__container">
+              <div
+                class="masonry__item col-md-12 text-center"
+                data-masonry-filter="Print"
+              >
+                <div class="project-thumb">
+                  <a
+                    href="https://drive.google.com/drive/folders/1f7nP4t2QreibLR-Px7gY-gDcG_k2p_pn"
+                  >
+                    <img
+                      alt="Image"
+                      class="border--round"
+                      src="img/announcment1.jpg"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container" id="round3Applicants">
+          <h1 class="text-center">Round 2 Applications</h1>
+          <div class="masonry">
+            <div class="masonry__container">
+              <div
+                class="masonry__item col-md-12 text-center"
+                data-masonry-filter="Print"
+              >
+                <div class="project-thumb">
+                  <a
+                    href="https://drive.google.com/drive/folders/125NPzIZtWW6qfQbHfW0N9VwOqtqtHDV7?usp=sharing"
+                  >
+                    <img
+                      alt="Image"
+                      class="border--round"
+                      src="img/MC 23'24 (2).jpg"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section> -->
+        <!--<div class="container" id="round4Applicants" >
+                    <h1 class="text-center">Round 4 Applications</h1>
+                    <div class="masonry">
+                     
+                        
+                        <div class="masonry__container ">
+                            <div class="masonry__item col-md-12 text-center" data-masonry-filter="Print">
+                                <div class="project-thumb">
+                                    <a href="https://drive.google.com/drive/folders/1oTfx_ps6CGO8NzAOkSaKMzObYhqtOTQ1?usp=sharing">
+                                        <img alt="Image" class="border--round" src="img/round 4.png" />
+                                    </a>
+                                   
+                                </div>
+                            </div>
+                            
+                        </div>
+                        
+                    </div>
+                    
+                </div>-->
+      </section>
+
+      <!--END OF ROUNDS ANNOUNCEMENTS-->
+
+      <!--end of container-->
+
+      <footer class="footer-4 space--sm text-center-xs footer-white">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-12 text-center">
+              <div class="footer-logo-wrap">
+                <img src="img/logo awan.png" alt="Logo" loading="lazy" style="max-width: 120px; height: auto; display: block; opacity: 1;">
+              </div>
+              <p style="color: #252525; font-size: 16px; margin-bottom: 15px; font-weight: 300;">
+                <strong style="color: #7D221F;">AIESEC in Egypt</strong> <span style="color: #555;">|</span> <span style="color: #444;">MC 26'27 Application</span>
+              </p>
+              <div class="footer-divider">
+                <p style="color: #444; font-size: 14px; margin-bottom: 10px;">
+                  &copy; 2025 All rights reserved. <span style="color: #555;">|</span> MC EGYPT
+                </p>
+                <p style="color: #555; font-size: 13px; font-style: italic;">
+                  Created with ?? by <a href="https://www.linkedin.com/in/mohamed-wael-407945228/" class="footer-credit-link">Mohamed Wael MCVP IM 25'26'</a>
+                </p>
+              </div>
+            </div>
+          </div>
+          <!--end of row-->
+        </div>
+        <!--end of container-->
+      </footer>
+    </div>
+    <!--<div class="loader"></div>-->
+    <a
+      class="back-to-top inner-link"
+      href="#start"
+      data-scroll-class="100vh:active"
+    >
+      <i class="stack-interface stack-up-open-big"></i>
+    </a>
+    <script>
+      (function() {
+        function hidePreloader() {
+          var el = document.getElementById('page-preloader');
+          if (el) { el.classList.add('preloader-done'); }
+        }
+        function whenImagesReady() {
+          var imgs = document.querySelectorAll('img');
+          var total = imgs.length;
+          if (total === 0) { hidePreloader(); return; }
+          var done = 0;
+          function check() {
+            done++;
+            if (done >= total) hidePreloader();
+          }
+          imgs.forEach(function(img) {
+            if (img.complete) check();
+            else {
+              img.addEventListener('load', check);
+              img.addEventListener('error', check);
+            }
+          });
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', function() {
+            whenImagesReady();
+            setTimeout(hidePreloader, 8000);
+          });
+        } else {
+          whenImagesReady();
+          setTimeout(hidePreloader, 8000);
+        }
+      })();
+    </script>
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/flickity.min.js"></script>
+    <script src="js/easypiechart.min.js"></script>
+    <script src="js/parallax.js"></script>
+    <script src="js/typed.min.js"></script>
+    <script src="js/datepicker.js"></script>
+    <script src="js/isotope.min.js"></script>
+    <script src="js/ytplayer.min.js"></script>
+    <script src="js/lightbox.min.js"></script>
+    <script src="js/granim.min.js"></script>
+    <script src="js/jquery.steps.min.js"></script>
+    <script src="js/countdown.min.js"></script>
+    <script src="js/twitterfetcher.min.js"></script>
+    <script src="js/spectragram.min.js"></script>
+    <script src="js/smooth-scroll.min.js"></script>
+    <script src="js/scripts.js"></script>
+    <script>
+      $(".btn--primary").click(() => {
+        var name = $("#name").val();
+        var email = $("#email").val();
+        var link = $("#link").val();
+
+        if (name && email && link) {
+          if (email.length < 4) {
+            var msg = "Please Enter a valid email.";
+            document.getElementById("sign_up_error_msg").innerHTML = msg;
+            document.getElementById("form_msg").style.display = "block";
+            return;
+          }
+
+          if (!email.includes("@") || !email.includes(".")) {
+            var msg = "Please enter a valid email!";
+            document.getElementById("sign_up_error_msg").innerHTML = msg;
+            document.getElementById("form_msg").style.display = "block";
+            return;
+          }
+
+          //			$('.ps-form-error').css('display', 'none');
+          $(".form-error").addClass("disabled");
+
+          $(".btn--primary").addClass("disabled");
+
+          submitPlatformSupportRequest(name, email, link);
+        } else {
+          $(".btn--primary").removeClass("disabled");
+        }
+      });
+
+      function submitPlatformSupportRequest(name, email, link) {
+        $(".btn--primary").removeClass("disabled");
+        $(".btn--primary").attr("disabled", "disabled").on("click");
+
+        var platform_index = 4;
+        // console.log(link)
+
+        // if(link.length > 65){
+        //     var links = link.replace(/(\r\n|\n|\r)/gm, "");
+
+        //     console.log(links)
+
+        // }
+        // console.log(link.length)
+
+        var username = "endpointauth";
+        var mutation = '{externalLogin(username:"' + username + '"){token}}';
+        var category = 3;
+        var url_auth_raw =
+          "https://alpha.aiesec.org.eg/graphql?query=mutation" + mutation;
+        var url_auth_encoded = encodeURI(url_auth_raw);
+        $.ajax({
+          url: url_auth_encoded,
+          type: "post",
+          success: function (data) {
+            var token_auth = "JWT " + data["data"]["externalLogin"]["token"];
+            var query =
+              '{ addCustomerRequest ( input: { name: "' +
+              name +
+              '" email: "' +
+              email +
+              '" msg: "' +
+              link +
+              '" category: ' +
+              category +
+              " platform: " +
+              platform_index +
+              " }){ myCustomerrequest { id }}}";
+            var url_raw =
+              "https://alpha.aiesec.org.eg/graphql?query=mutation" + query;
+            var url_encoded = encodeURI(url_raw);
+            $.ajax({
+              url: url_encoded,
+              type: "post",
+              headers: {
+                Authorization: token_auth,
+              },
+              success: function (data) {
+                var ps_response = data;
+
+                //					$('.ps-form-error').css('display', 'none');
+                $("#name").val("");
+                $("#email").val("");
+                $("#link").val("");
+
+                alert(
+                  "Your Application has been Submitted. We will get back to you soon."
+                );
+              },
+              async: true,
+            });
+          },
+          async: true,
+        });
+      }
+    </script>
+  </body>
+</html>
