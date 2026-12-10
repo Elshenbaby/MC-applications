@@ -39,5 +39,9 @@ server that is not in this repo is **deleted** (the live deploy mirrors `main` e
 
 ## Older versions
 
+The code of earlier years is kept in `archive/*` branches (never published by these workflows):
+`archive/mc-21-22`, `archive/mc-23-24`, `archive/mc-24-25`, `archive/mc-25-26`. MC 22.23 was not found anywhere.
+
+
 Earlier years are still online on the same server: mc2526.aiesec.org.eg (MC 25.26),
 mc2223.aiesec.org.eg / mc2324.aiesec.org.eg (MC 23.24).

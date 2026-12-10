@@ -3,9 +3,10 @@ name: Deploy preview (mcegypt.aiesec.org.eg/preview/)
 # Every push to a branch other than main is published to the preview address,
 # so a new version can be checked before it is merged into main and goes live.
 # Only one preview exists: the last branch pushed is the one shown.
+# archive/* branches hold the code of earlier years and are never published.
 on:
   push:
-    branches-ignore: [main]
+    branches-ignore: [main, 'archive/**']
   workflow_dispatch:
 
 concurrency:
