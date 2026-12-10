@@ -559,7 +559,7 @@
       <div class="container">
         <div class="mcpe-grid">
           <div class="portrait reveal from-left">
-            <div class="frame"><img src="img/sharaf-rouh.jpg" alt="Youssef Sharaf, MC President of AIESEC in Egypt, wearing the MC Rouh 2026–2027 hoodie" width="720" height="960" loading="lazy" /></div>
+            <div class="frame"><img src="img/sharaf-rouh.jpg" alt="Youssef Sharaf, MC President of AIESEC in Egypt" width="720" height="960" loading="lazy" /></div>
             <div class="badge"><img src="img/rouh-logo-cream.png" alt="" /><div><strong>Youssef Sharaf</strong><small>MCPc · MC Rouh</small></div></div>
           </div>
           <div class="quote">
@@ -582,7 +582,7 @@
 
         <div class="stats">
           <div class="stat reveal" style="--d:0s"><div class="num"><span data-count="10000" data-format="1">0</span><small>EGP</small></div><p>Monthly salary, up to</p></div>
-          <div class="stat reveal" style="--d:.08s"><div class="num"><span data-count="12">0</span><small>+1</small></div><p>Months of term + a paid shadowing month</p></div>
+          <div class="stat reveal" style="--d:.08s"><div class="num"><span data-count="7">0</span></div><p>Months of MC experience</p></div>
           <div class="stat reveal" style="--d:.16s"><div class="num"><span data-count="10">0</span></div><p>Documents in the application package</p></div>
           <div class="stat reveal" style="--d:.24s"><div class="num"><span data-count="9">0</span></div><p>Questionnaire blocks</p></div>
         </div>
@@ -604,7 +604,7 @@
             <h3>Team Dates</h3>
             <ul>
               <li>Must be available physically at the MC office starting from <span class="highlight-date">14th of December 2026</span></li>
-              <li>The MC term officially starts from the <strong>1st of August 2026</strong> till the <strong>31st of July 2027</strong>, a total period of 12 months and one extra paid shadowing month (July of 2027)</li>
+              <li>The MC experience is a total period of <strong>7 months</strong>, starting from the <strong>14th of December 2026</strong></li>
             </ul>
           </article>
           <article class="glass reveal" style="--d:.12s">
@@ -668,6 +668,28 @@
                   <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>11:59 PM GMT+2</span>
                 </div>
                 <p>Vote of Confidence (VoC) deadline.</p>
+                <div class="t-left"></div>
+              </div>
+            </li>
+            <li class="t-item reveal" data-start="2026-12-13T00:00:00+02:00" data-end="2026-12-14T23:59:00+02:00">
+              <div class="t-dot">4</div>
+              <div class="t-card">
+                <div class="t-top"><h3>Interviews</h3><span class="chip">Upcoming</span></div>
+                <div class="t-date">
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="16" rx="3" /><path d="M3 9.5h18M8 2.5v4M16 2.5v4" /></svg>Sunday, 13th or Monday, 14th of December 2026</span>
+                </div>
+                <p>Each applicant is interviewed on one of the two days. You'll be contacted with your interview slot.</p>
+                <div class="t-left"></div>
+              </div>
+            </li>
+            <li class="t-item reveal" data-start="2026-12-14T00:00:00+02:00" data-end="2026-12-14T23:59:00+02:00">
+              <div class="t-dot">5</div>
+              <div class="t-card">
+                <div class="t-top"><h3>Announcement</h3><span class="chip">Upcoming</span></div>
+                <div class="t-date">
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="16" rx="3" /><path d="M3 9.5h18M8 2.5v4M16 2.5v4" /></svg>Monday, 14th of December 2026</span>
+                </div>
+                <p>The MC 26.27 results are announced.</p>
                 <div class="t-left"></div>
               </div>
             </li>
@@ -954,6 +976,7 @@
     var cdLabel = document.getElementById("cdLabel"), cdDate = document.getElementById("cdDate"), cdWrap = document.getElementById("countdown");
     var heroCta = document.getElementById("heroCta"), heroCtaText = document.getElementById("heroCtaText"), submitMeta = document.getElementById("submitMeta");
     var items = Array.prototype.slice.call(document.querySelectorAll(".t-item[data-deadline]"));
+    var events = Array.prototype.slice.call(document.querySelectorAll(".t-item[data-start]"));
     var lastIdx = null;
     function pad(n) { return (n < 10 ? "0" : "") + n; }
     function setNum(u, v) { var s = pad(v); if (nums[u].textContent !== s) { nums[u].textContent = s; if (!reduce) { nums[u].classList.remove("tick"); void nums[u].offsetWidth; nums[u].classList.add("tick"); } } }
@@ -973,11 +996,18 @@
         chip.textContent = done ? "Closed" : next ? "Open now" : "Upcoming";
         left.textContent = done ? "" : human(t - now);
       });
+      events.forEach(function (li) {
+        var st = new Date(li.getAttribute("data-start")).getTime(), en = new Date(li.getAttribute("data-end")).getTime();
+        var chip = li.querySelector(".chip"), left = li.querySelector(".t-left"), done = en <= now, live = st <= now && !done;
+        li.classList.toggle("is-done", done); li.classList.toggle("is-next", live);
+        chip.textContent = done ? "Done" : live ? "Happening now" : "Upcoming";
+        left.textContent = done || live ? "" : "Starts in " + human(st - now).replace(" left", "");
+      });
       if (idx === -1) {
         if (lastIdx !== -1) {
           cdLabel.textContent = "Applications are closed";
           cdWrap.style.display = "none";
-          cdDate.innerHTML = '<p class="closed-note">Applications for MC 26.27 are closed. Thank you to everyone who applied.</p>';
+          cdDate.innerHTML = '<p class="closed-note">Applications for MC 26.27 are closed. Interviews take place on Sunday 13 or Monday 14 December, and results are announced on Monday 14 December 2026.</p>';
           heroCtaText.textContent = "See the timeline"; heroCta.href = "#time"; heroCta.removeAttribute("target");
           submitMeta.textContent = "The application deadline has passed.";
         }
